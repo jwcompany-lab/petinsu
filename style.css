@@ -131,7 +131,8 @@ button, input { font-family:inherit; }
 /* Direct Compare Cards (Enhanced) */
 .direct-notice { background:var(--orange-bg); border:2px solid var(--orange); border-left:7px solid var(--orange); border-radius:var(--radius); padding:20px 24px; margin-bottom:24px; display:flex; align-items:flex-start; gap:14px; box-shadow:0 8px 22px rgba(234,88,12,0.12); }
 .direct-notice-icon { font-size:1.5rem; line-height:1.2; flex-shrink:0; }
-.direct-notice strong { display:block; color:var(--navy); font-size:1.02rem; margin-bottom:4px; }
+.direct-notice > div > strong { display:block; color:var(--navy); font-size:1.02rem; margin-bottom:4px; }
+.direct-notice p strong { display:inline; color:var(--navy); font-weight:800; }
 .direct-notice p { font-size:0.93rem; color:#374151; }
 .hl-red { color:var(--red-dark); font-weight:800; text-decoration:underline; text-underline-offset:3px; }
 .tab-center { text-align:center; }
