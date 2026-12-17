@@ -30,21 +30,22 @@
       <div>
         <div class="pill-row">
           <span class="pill pill-orange">유자격 보험설계사 1:1 비교</span>
-          <span class="pill pill-navy">상담 완료 시 건강키트 안내</span>
+          <span class="pill pill-navy">가입 확인 시 건강키트 안내</span>
         </div>
         <h1>우리 아이 맞춤 펫보험<br /><span class="accent">전문가 무료 비교상담</span></h1>
-        <p class="hero-lead">품종·나이·병원 이력에 맞춰 보장 한도, 슬개골·치과 특약, 대기기간, 할인 항목까지 한 번에 비교해 드립니다.</p>
+        <p class="hero-lead">품종·나이·병원 이력에 맞춰 보장 한도, 슬개골·치과 특약, 대기기간, 할인 항목까지 비교해 드립니다.</p>
         <div class="reward-strip">
           <div class="reward-strip-head">
             <strong>핏펫 어헤드 소변검사 건강키트 안내</strong>
-            <span class="reward-tag">비교상담 완료 시</span>
+            <span class="reward-tag">가입 조건 충족 시</span>
           </div>
-          <p>본 페이지에서 <strong>전문가 무료 비교상담을 완료</strong>하신 보호자님께 핏펫 어헤드 소변검사 키트를 안내해 드립니다.</p>
+          <p><strong>전문가 비교상담을 통한 가입</strong>이 확인된 보호자님께 건강키트를 드립니다.</p>
+          <p class="reward-note">※ 단순 상담 완료 건은 제공 대상에서 제외되며, 관련 법령 기준에 따라 운영됩니다.</p>
         </div>
         <div class="cta-pair single">
           <a href="#consult-form" class="btn btn-orange">무료 비교상담 신청하기</a>
         </div>
-        <p class="hero-note">※ 리앤컴퍼니는 접수 및 기초정보 확인만 수행하며, 실제 상품 비교·설계 설명은 글로벌금융판매 새길지사 소속 유자격 설계사가 담당합니다.</p>
+        <p class="hero-note">※ 신청 접수(리앤컴퍼니)는 기초정보 확인만 진행하며, 전문가 비교상담을 신청하신 경우 비교 설명·설계는 ㈜글로벌금융판매 새길지사 소속 유자격 설계사가 담당합니다.</p>
       </div>
       <div class="pet-visual-grid">
         <div class="pet-card" role="button" tabindex="0" onclick="selectFormPet('강아지')" onkeydown="if(event.key==='Enter')selectFormPet('강아지')">
@@ -59,7 +60,7 @@
             <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=900&q=80" alt="아기 고양이" onerror="this.replaceWith(makeFallback('🐱','아기 고양이'))" />
             <span class="pet-chip">반려묘 상담</span>
           </div>
-          <div class="pet-card-body"><h3>고양이 맞춤 비교</h3><p>방광염·구강질환·이물질 내시경 점검</p><span class="pet-card-link">폼에 자동 선택 →</span></div>
+          <div class="pet-card-body"><h3>고양이 맞춤 비교</h3><p>비뇨기·구강·이물질 내시경 점검</p><span class="pet-card-link">폼에 자동 선택 →</span></div>
         </div>
       </div>
     </div>
@@ -115,7 +116,7 @@
         <div class="flow-step"><span class="flow-num">STEP 01</span><h4>간편 상담 신청</h4><p>반려동물 구분·품종·생년월일·보호자 정보·지역을 입력합니다.</p></div>
         <div class="flow-step"><span class="flow-num">STEP 02</span><h4>기초정보 확인</h4><p>리앤컴퍼니가 접수 내역을 확인한 뒤 소속 지사로 이관합니다.</p></div>
         <div class="flow-step"><span class="flow-num">STEP 03</span><h4>맞춤 비교 안내</h4><p>새길지사 설계사가 보험사별 한도·대기기간·할인을 비교 설명합니다.</p></div>
-        <div class="flow-step"><span class="flow-num">STEP 04</span><h4>건강키트 안내</h4><p>비교상담 완료 확인 후 핏펫 어헤드 소변검사 키트를 안내합니다.</p></div>
+        <div class="flow-step"><span class="flow-num">STEP 04</span><h4>가입 확인 시 증정</h4><p>비교상담을 통한 가입 확인 후 핏펫 어헤드 소변검사 키트를 드립니다.</p></div>
       </div>
     </div>
   </section>
@@ -123,30 +124,53 @@
   <section id="coverage-check" class="section section-cream">
     <div class="container">
       <div class="sec-head">
-        <span class="sec-kicker">CHECKLIST</span>
+        <span class="sec-kicker">COVERAGE INFOGRAPHIC</span>
         <h2>보장되는 영역과 미리 알아야 할 제외 영역</h2>
-        <p>세부 보장 범위와 대기기간은 보험사·플랜·특약에 따라 다르므로 반드시 가입 시 약관을 확인하세요.</p>
+        <p id="covSub">세부 보장 범위와 대기기간은 보험사·플랜·특약에 따라 다르므로 반드시 가입 시 약관을 확인하세요.</p>
       </div>
-      <div class="cov-grid">
-        <div class="cov-card ok">
-          <h3>대표 보장 검토 영역</h3>
-          <ul class="cov-list">
-            <li><strong>상해·질병 입원/통원:</strong> 진찰·검사·처치·약제 등 (1일 한도·자기부담금 적용)</li>
-            <li><strong>수술비:</strong> 일반 비수술 한도 대비 큰 수술 당일 한도 확인</li>
-            <li><strong>슬개골·관절 / 치과·구강:</strong> 확장특약 가입 여부 및 치료 목적 기준 확인</li>
-            <li><strong>MRI·CT·내시경:</strong> 기본 의료비 포함 여부 및 별도 확장한도 체크</li>
-            <li><strong>특수 처치·배상책임:</strong> 항암·특정약물·배상책임 등 회사별 선택 특약</li>
-          </ul>
+
+      <div class="tab-center">
+        <div class="tab-switch compact" role="tablist" aria-label="반려동물 기준 선택">
+          <button type="button" class="tab-btn active" id="covTabDog" onclick="renderCoverage('dog')">🐶 강아지 기준</button>
+          <button type="button" class="tab-btn" id="covTabCat" onclick="renderCoverage('cat')">🐱 고양이 기준</button>
         </div>
-        <div class="cov-card warn">
-          <h3>대표 미보상 · 제한 영역</h3>
-          <ul class="cov-list">
-            <li><strong>기왕증 및 대기기간 내 발병:</strong> 가입 전 진단 질환, 일반질병 30일·관절 최대 1년 등</li>
-            <li><strong>예방 목적 항목:</strong> 예방접종, 정기 건강검진, 예방 목적 스케일링</li>
-            <li><strong>미용·정상 생리 관련:</strong> 미용 처치, 질병 외 중성화·피임, 정상 임신·출산</li>
-            <li><strong>사료·영양제 등:</strong> 약관상 치료비로 인정되지 않는 건강보조식품</li>
-            <li><strong>중복 가입 시 비례보상:</strong> 실손형은 실제 손해액을 초과해 이중 지급되지 않음</li>
-          </ul>
+      </div>
+
+      <div class="ox-grid">
+        <div class="ox-card ok">
+          <div class="ox-head">
+            <div class="ox-head-left">
+              <span class="ox-mark">O</span>
+              <h3 id="covOkTitle">보장 검토 영역 (강아지 기준)</h3>
+            </div>
+            <span class="ox-head-pill">약관·특약 기준</span>
+          </div>
+          <div class="tile-list" id="covOkList"></div>
+        </div>
+
+        <div class="ox-card bad">
+          <div class="ox-head">
+            <div class="ox-head-left">
+              <span class="ox-mark">X</span>
+              <h3>미보상 · 제한 영역</h3>
+            </div>
+            <span class="ox-head-pill">가입 전 필수 확인</span>
+          </div>
+          <div class="tile-list" id="covWarnList"></div>
+        </div>
+      </div>
+
+      <div class="bottom-info-grid">
+        <div class="mini-panel">
+          <h4>대기기간 타임라인 (가입일 기준 예시)</h4>
+          <p class="panel-cap">실제 면책·대기기간은 보험사 및 선택 특약별로 상이합니다.</p>
+          <div class="timeline" id="timelineWrap"></div>
+        </div>
+
+        <div class="mini-panel">
+          <h4>헷갈리기 쉬운 보장 O / X 비교</h4>
+          <p class="panel-cap">같은 처치라도 ‘치료 목적’인지 ‘예방 목적’인지에 따라 달라집니다.</p>
+          <div class="vs-list" id="oxWrap"></div>
         </div>
       </div>
     </div>
@@ -165,8 +189,8 @@
           <p>리앤컴퍼니는 접수 및 기초정보 확인만 진행하며, 상품 비교·설계 설명은 유자격 보험설계사가 안내합니다.</p>
           <ul class="aside-steps">
             <li><span class="aside-num">1</span><span>최소 정보(반려동물·보호자·지역) 간편 접수</span></li>
-            <li><span class="aside-num">2</span><span>글로벌금융판매 새길지사 설계사 이관·맞춤 비교</span></li>
-            <li><span class="aside-num">3</span><span>상담 완료 확인 후 핏펫 어헤드 건강키트 안내</span></li>
+            <li><span class="aside-num">2</span><span>㈜글로벌금융판매 새길지사 설계사 이관·맞춤 비교</span></li>
+            <li><span class="aside-num">3</span><span>가입 확인 시 핏펫 어헤드 건강키트 증정</span></li>
           </ul>
           <div class="aside-call">
             담당 지사 문의 (글로벌금융판매 새길지사 대표 김종욱)
@@ -180,8 +204,8 @@
               <div class="field full">
                 <label>반려동물 구분 <span class="req">*</span></label>
                 <div class="radio-pair">
-                  <label class="radio-pill"><input type="radio" name="petType" value="강아지" checked /><span>🐶 강아지</span></label>
-                  <label class="radio-pill"><input type="radio" name="petType" value="고양이" /><span>🐱 고양이</span></label>
+                  <label class="radio-pill"><input type="radio" name="petType" value="강아지" checked onchange="renderCoverage('dog')" /><span>🐶 강아지</span></label>
+                  <label class="radio-pill"><input type="radio" name="petType" value="고양이" onchange="renderCoverage('cat')" /><span>🐱 고양이</span></label>
                 </div>
               </div>
               <div class="field"><label for="breed">품종 (견종/묘종) <span class="req">*</span></label><input type="text" id="breed" placeholder="예: 말티푸, 코숏" required /></div>
@@ -200,7 +224,7 @@
                 <button type="button" class="consent-view-btn" onclick="openTerms('third')">전문 보기</button>
               </div>
             </div>
-            <button type="submit" id="consultSubmitBtn" class="btn btn-orange submit-btn">무료 비교상담 신청하고 건강키트 안내받기</button>
+            <button type="submit" id="consultSubmitBtn" class="btn btn-orange submit-btn">무료 비교상담 신청하기</button>
             <p class="form-fine">입력하신 정보는 상담 신청 확인 및 안내 목적 외에는 사용되지 않습니다.</p>
           </form>
           <div id="consultSuccess" class="success-box" role="status">
@@ -217,20 +241,20 @@
       <div class="footer-grid">
         <div>
           <h4>보험 비교·상담 및 모집종사자 정보</h4>
-          <p>소속/지사: (주)글로벌금융판매 새길지사 대표 김종욱<br />협회 등록번호: 제2009091278호 (손해보험·생명보험)<br />대표 연락처: 010-8626-9280</p>
+          <p>소속/지사: ㈜글로벌금융판매 새길지사 대표 김종욱<br />협회 등록번호: 제2009091278호 (손해보험·생명보험)<br />대표 연락처: 010-8626-9280</p>
         </div>
         <div>
-          <h4>광고 접수·데이터 운영 및 심의 안내</h4>
+          <h4>서비스 이용 및 운영 안내</h4>
           <p>운영사: 리앤컴퍼니 (Re&amp;company) — 접수·기초정보 확인 전용<br />사업자등록번호: 205-21-81471<br />주소: 대전시 서구 둔산서로 17, 402호<br />준법감시인 심의필: 전문가 상담 페이지 승인 후 번호·유효기간 기입</p>
         </div>
       </div>
       <hr class="footer-divider" />
       <div class="footer-legal">
-        <p>• 본 페이지는 오프라인(설계사) 펫보험 비교상담 전용 광고물이며, (주)글로벌금융판매는 다수의 보험사와 계약 체결 및 대리·중개하는 보험대리점입니다.</p>
+        <p>• 본 페이지는 오프라인(설계사) 펫보험 비교상담 전용 광고물이며, ㈜글로벌금융판매는 다수의 보험사와 계약 체결 및 대리·중개하는 보험대리점입니다.</p>
+        <p>• 신청 접수(리앤컴퍼니)는 기초정보 확인만 진행하며, 전문가 비교상담을 신청하신 경우 비교 설명·설계는 ㈜글로벌금융판매 새길지사 소속 유자격 설계사가 담당합니다.</p>
         <p>• 보험계약 체결 전 반드시 상품설명서 및 약관을 읽어보시기 바랍니다. 보험사는 해당 상품에 대해 충분히 설명할 의무가 있으며, 가입자는 가입에 앞서 충분한 설명을 받으시기 바랍니다.</p>
         <p>• 기존 보험계약을 해지하고 새로운 보험계약을 체결하는 경우 보험 인수가 거절되거나 보험료가 인상되는 등 보장 내용이 달라질 수 있습니다.</p>
-        <p>• 리앤컴퍼니는 상품 설명·비교·설계 권유를 수행하지 않으며, 제3자 제공 동의 완료 후 유자격 소속 설계사를 통해 상담이 진행됩니다.</p>
-        <p>• 핏펫 어헤드 건강키트 안내는 관련 법령(보험업법 제98조 등) 한도 및 내부 지급 기준에 따라 상담 완료 건에 한해 운영됩니다.</p>
+        <p>• 핏펫 어헤드 건강키트 제공은 관련 법령(보험업법 제98조 등) 한도 및 내부 지급 기준에 따라 전문가 비교상담을 통한 가입 확인 건에 한해 운영되며, 단순 상담 완료 건은 제외됩니다.</p>
       </div>
     </div>
   </footer>
@@ -246,16 +270,92 @@
 
   <script>
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzDoHqplTj-hi3KeFDj5QpHVOXdBwJlclIknwxmqTsc01bW0nmQrBGChLPJVjrZIWkJrQ/exec";
+    const COVERAGE_DATA = {
+      dog: {
+        okTitle:"보장 검토 영역 (강아지 기준)",
+        sub:"세부 보장 범위와 대기기간은 보험사·플랜·특약에 따라 다르므로 반드시 가입 시 약관을 확인하세요.",
+        ok:[
+          ["🏥","상해·질병 입원/통원","진찰·검사·처치·약제 등 기본 실손 보장","1일 한도·자부담"],
+          ["🩺","수술 당일 의료비","일반 비수술 한도 대비 큰 별도 수술 한도 확인","최대 250만 원급"],
+          ["🦴","슬개골·관절 / 치과·구강","확장특약 가입 여부 및 치료 목적 기준 확인","특약·대기 확인"],
+          ["🧠","MRI · CT · 내시경","기본 포함 여부 및 별도 고액검사 확장한도 체크","고액검사 대비"],
+          ["💊","특수처치 · 배상책임","항암·특정약물(아포퀠 등)·반려견 배상책임","회사별 선택"]
+        ],
+        warn:[
+          ["⛔","가입 전 기왕증","가입 전 진단·치료 이력이 있거나 고지 대상인 질환","보상 제외"],
+          ["⏳","대기기간 내 발병","보장개시일 전 발생한 질병·관절·치과 질환","면책기간"],
+          ["💉","예방 목적 항목","예방접종, 정기 건강검진, 예방 목적 스케일링","보상 제외"],
+          ["✂️","미용 · 정상 생리","미용 처치, 질병 외 중성화·피임, 정상 임신·출산","보상 제외"],
+          ["🥣","사료·영양제 / 중복 보상","보조식품 미보상 · 실손 중복 가입 시 비례보상","유의사항"]
+        ],
+        timeline:[
+          ["가입 직후","","상해 사고","일반적으로 개시","short"],
+          ["약 30일","mid","일반 질병 · 치과/구강","최초계약일 기준 확인","mid"],
+          ["180일 ~ 1년","long","슬개골 · 고관절","특약별 면책 확인","long"]
+        ],
+        ox:[
+          ["O 치료 목적","치주질환 치료 목적 스케일링","X 예방 목적","예방·미용 목적 스케일링"],
+          ["O 질병 치료","치료 목적 검사·수술·약물","X 비치료","예방접종·미용·사료/영양제"]
+        ]
+      },
+      cat: {
+        okTitle:"보장 검토 영역 (고양이 · 비뇨기/구강 위주)",
+        sub:"반려묘 다빈도 질환인 비뇨기(방광염 등)·구강/치과·이물 내시경 중심으로 정리했습니다. 세부 약관을 꼭 확인하세요.",
+        ok:[
+          ["🏥","상해·질병 입원/통원","진찰·혈액/영상검사·처치·약제 실손 보장","1일 한도·자부담"],
+          ["💧","비뇨기·방광염·신장 질환","방광염·요로계 입원/통원 및 지속 처치 대비","다빈도 중점"],
+          ["🦷","구강·치과 질환 확장","치석제거·부정교합·구내염 등 치료 목적 기준 확인","특약·대기 확인"],
+          ["🔬","이물 내시경 · MRI · CT","삼킴 사고 이물제거·정밀 영상검사 확장한도 체크","고액검사 대비"],
+          ["💊","특정약물 · 장례지원비","항암·특정약물치료·배상책임·장례지원비 등","회사별 선택"]
+        ],
+        warn:[
+          ["⛔","가입 전 기왕증","가입 전 진단·치료받은 비뇨기·구강 질환 등","보상 제외"],
+          ["⏳","대기기간 내 발병","최초계약일 기준 면책기간 내 발생한 질병","면책기간"],
+          ["💉","예방 목적 항목","종합백신·항체가 검사·정기 건강검진","보상 제외"],
+          ["✂️","미용 · 정상 생리","미용 처치, 질병 외 중성화·피임, 정상 임신·출산","보상 제외"],
+          ["🥣","처방식·영양제 / 중복 보상","보조식품·사료 미보상 · 실손 중복 시 비례보상","유의사항"]
+        ],
+        timeline:[
+          ["가입 직후","","상해 사고","일반적으로 개시","short"],
+          ["약 30일","mid","일반 질병 · 비뇨기 · 구강/치과","최초계약일 기준 확인","mid"],
+          ["특약별 상이","long","일부 확장담보 · 특정질환","반려묘 약관 필수 확인","long"]
+        ],
+        ox:[
+          ["O 치료 목적","구강질환 치료 목적 스케일링","X 예방 목적","예방 목적 치석제거"],
+          ["O 비뇨기 치료","방광염·요로계 치료 입원/통원","X 비치료","예방접종·처방식·영양제"]
+        ]
+      }
+    };
     const TERMS = {
       collect: {
         title: "[필수] 개인정보 수집·이용 동의 (리앤컴퍼니)",
-        html: `<p><strong>1. 수집·이용하는 자:</strong> 리앤컴퍼니 (Re&amp;company)</p><p><strong>2. 목적:</strong> 펫보험 비교상담 신청 접수, 기초정보 확인 및 건강키트 안내</p><p><strong>3. 항목:</strong> 반려동물 구분, 품종, 생년월일, 보호자 성함, 연락처, 거주 지역, 신청 일시</p><p><strong>4. 보유 기간:</strong> 목적 달성 시 또는 최대 1년 (철회 요청 시 즉시 파기)</p><p><strong>5. 거부 권리:</strong> 동의를 거부할 수 있으나, 거부 시 비교상담 신청이 제한됩니다.</p>`
+        html: `<p><strong>1. 수집·이용하는 자:</strong> 리앤컴퍼니 (Re&amp;company)</p><p><strong>2. 목적:</strong> 펫보험 비교상담 신청 접수, 기초정보 확인 및 가입 확인 시 건강키트 제공 안내</p><p><strong>3. 항목:</strong> 반려동물 구분, 품종, 생년월일, 보호자 성함, 연락처, 거주 지역, 신청 일시</p><p><strong>4. 보유 기간:</strong> 목적 달성 시 또는 최대 1년 (철회 요청 시 즉시 파기)</p><p><strong>5. 거부 권리:</strong> 동의를 거부할 수 있으나, 거부 시 비교상담 신청이 제한됩니다.</p>`
       },
       third: {
         title: "[필수] 개인정보 제3자 제공 동의 (㈜글로벌금융판매)",
-        html: `<p><strong>1. 제공받는 자:</strong> (주)글로벌금융판매 새길지사 및 소속 보험설계사</p><p><strong>2. 목적:</strong> 펫보험 비교·맞춤 설계 상담 및 상담 완료 시 건강키트 안내</p><p><strong>3. 항목:</strong> 반려동물 구분, 품종, 생년월일, 보호자 성함, 연락처, 거주 지역, 신청 일시</p><p><strong>4. 보유 기간:</strong> 상담 종료 후 최대 1년 (관계 법령 보존 기간 별도)</p><p><strong>5. 거부 권리:</strong> 동의를 거부할 수 있으나, 거부 시 소속 설계사 비교상담이 제한됩니다.</p>`
+        html: `<p><strong>1. 제공받는 자:</strong> ㈜글로벌금융판매 새길지사 및 소속 보험설계사</p><p><strong>2. 목적:</strong> 펫보험 비교·맞춤 설계 상담 및 비교상담을 통한 가입 확인 시 건강키트 제공 안내</p><p><strong>3. 항목:</strong> 반려동물 구분, 품종, 생년월일, 보호자 성함, 연락처, 거주 지역, 신청 일시</p><p><strong>4. 보유 기간:</strong> 상담 종료 후 최대 1년 (관계 법령 보존 기간 별도)</p><p><strong>5. 거부 권리:</strong> 동의를 거부할 수 있으나, 거부 시 소속 설계사 비교상담이 제한됩니다.</p>`
       }
     };
+
+    function renderCoverage(type) {
+      document.getElementById("covTabDog").classList.toggle("active", type === "dog");
+      document.getElementById("covTabCat").classList.toggle("active", type === "cat");
+      const d = COVERAGE_DATA[type];
+      document.getElementById("covOkTitle").textContent = d.okTitle;
+      document.getElementById("covSub").textContent = d.sub;
+      document.getElementById("covOkList").innerHTML = d.ok.map(([ic, t, desc, b]) =>
+        `<div class="tile-item"><div class="tile-icon">${ic}</div><div class="tile-body"><div class="tile-title">${t}</div><div class="tile-desc">${desc}</div></div><span class="tile-badge">${b}</span></div>`
+      ).join("");
+      document.getElementById("covWarnList").innerHTML = d.warn.map(([ic, t, desc, b]) =>
+        `<div class="tile-item"><div class="tile-icon">${ic}</div><div class="tile-body"><div class="tile-title">${t}</div><div class="tile-desc">${desc}</div></div><span class="tile-badge">${b}</span></div>`
+      ).join("");
+      document.getElementById("timelineWrap").innerHTML = d.timeline.map(([p, pc, title, sub, fc]) =>
+        `<div class="tl-row"><div class="tl-period ${pc}">${p}</div><div class="tl-bar-wrap"><div class="tl-text">${title}<span>${sub}</span></div><div class="tl-track"><div class="tl-fill ${fc}"></div></div></div></div>`
+      ).join("");
+      document.getElementById("oxWrap").innerHTML = d.ox.map(([yt, yb, nt, nb]) =>
+        `<div class="vs-row"><div class="vs-box yes"><strong>${yt}</strong>${yb}</div><div class="vs-chip">VS</div><div class="vs-box no"><strong>${nt}</strong>${nb}</div></div>`
+      ).join("");
+    }
     function makeFallback(emoji, text) {
       const b = document.createElement("div"); b.className = "pet-photo-fallback";
       b.innerHTML = `<div class="emoji">${emoji}</div><span>${text}</span>`; return b;
@@ -263,6 +363,7 @@
     function selectFormPet(val) {
       const r = document.querySelector(`input[name="petType"][value="${val}"]`);
       if (r) r.checked = true;
+      renderCoverage(val === "고양이" ? "cat" : "dog");
       document.getElementById("consult-form").scrollIntoView({ behavior:"smooth" });
     }
     function formatPhone(el) {
@@ -306,9 +407,15 @@
         document.getElementById("consultSuccess").classList.add("show");
       }, 300);
     }
+
     const initPet = new URLSearchParams(window.location.search).get("pet");
-    if (initPet === "cat") selectFormPet("고양이");
-    else if (initPet === "dog") { const r = document.querySelector('input[name="petType"][value="강아지"]'); if (r) r.checked = true; }
+    if (initPet === "cat") {
+      const r = document.querySelector('input[name="petType"][value="고양이"]');
+      if (r) r.checked = true;
+      renderCoverage("cat");
+    } else {
+      renderCoverage("dog");
+    }
   </script>
 </body>
 </html>
