@@ -132,7 +132,6 @@
   <section id="coverage-check" class="section section-cream">
     <div class="container">
       <div class="sec-head">
-        <span class="sec-kicker">COVERAGE INFOGRAPHIC</span>
         <h2>보장되는 영역과 미리 알아야 할 제외 영역</h2>
         <p id="covSub">세부 보장 범위와 대기기간은 보험사·플랜·특약에 따라 다르므로 반드시 가입 시 약관을 확인하세요.</p>
       </div>
@@ -597,7 +596,7 @@
         type:"다이렉트_경유",
         submittedAt:new Intl.DateTimeFormat("ko-KR",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(new Date()),
         name, phone, petType:petKey === "dog" ? "강아지" : "고양이", breed:"-", petBirth:"-",
-        region:`다이렉트(${DIRECT_LINKS[selectedurer].name})`, preferredTime:isMobile() ? "MO" : "PC",
+        region:`다이렉트(${DIRECT_LINKS[selectedInsurer].name})`, preferredTime:isMobile() ? "MO" : "PC",
         agreeCollect:document.getElementById("gateAgreeCollect").checked ? "동의" : "미동의",
         agreeThirdParty:document.getElementById("gateAgreeThird").checked ? "동의" : "미동의",
         sourceUrl:targetUrl
