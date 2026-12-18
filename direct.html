@@ -179,15 +179,7 @@
 
   <footer class="footer">
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4>보험사별 준법감시인 심의필</h4>
-          <ul class="approval-list">
-            <li>• <strong>KB손해보험:</strong> 심의필 번호 및 유효기간 기입 예정</li>
-            <li>• <strong>현대해상:</strong> 심의필 번호 및 유효기간 기입 예정</li>
-            <li>• <strong>DB손해보험:</strong> 심의필 번호 및 유효기간 기입 예정</li>
-          </ul>
-        </div>
+      <div class="footer-grid single">
         <div>
           <h4>서비스 이용 및 운영 안내</h4>
           <p>운영사: 리앤컴퍼니 (Re&amp;company) — 경유 이력 확인 전용<br />사업자등록번호: 205-21-81471<br />주소: 대전시 서구 둔산서로 17, 402호</p>
@@ -316,46 +308,49 @@
           key:"kb", cls:"kb", rank:"01 · KB손해보험", tag:"연 총 4,000만 원 한도",
           title:"KB 다이렉트 펫보험", product:"금쪽같은 펫보험 · 반려견",
           stats:[["보상비율","최대 70%"],["입원 한도","연 2,000만"],["통원 한도","연 2,000만"]],
-          points:[
-            "<strong>입원·통원 분리 총 연 4,000만 원</strong>(2026.01 개정)으로 고액·장기치료 대비",
-            "<strong>MRI·CT·특정처치(이물제거)·특정약물·재활</strong> 통합 확장 보장(특약)",
-            "<strong>슬관절·고관절 탈구 및 치과/구강질환</strong>·백내장 수술 특약 구성 가능",
-            "만 0세(생후 61일 이후)부터 최대 만 20세까지 보장 검토 가능"
+          features:[
+            ["🏥","입·통원 분리 한도","2026.01 개정 · 고액·장기 대비","연 4,000만"],
+            ["🔬","통합 확장 담보(특약)","MRI·CT·이물제거·약물·재활","핵심 확장"],
+            ["🦴","관절·치과·백내장","슬·고관절 탈구·구강 수술 특약","특약 구성"],
+            ["🎂","가입·보장 연령","만 0세(생후 61일~)부터 검토","최대 20세"]
           ],
           discounts:[["동물등록 5%",""],["유기동물 3%",""],["다펫 2~3마리 5%",""],["다펫 4마리↑ 10%","ok"],["봉사·은퇴견 조건 확인",""]],
           fit:"장기 입원·대수술·항암 등 <strong>고액·중증 치료 한도</strong>를 중시하는 보호자",
           note:"* 플랜·특약별 가입금액·대기기간(일반 질병 30일 등) 및 할인 중복 조건은 이동 화면 약관 확인",
-          btn:"KB 다이렉트 보험료 조회 →"
+          btn:"KB 다이렉트 보험료 조회 →",
+          approval:"KB손해보험 심의필 번호 및 유효기간 기입 예정"
         },
         {
           key:"hi", keyId:"hyundai", cls:"hi", rank:"02 · 현대해상", tag:"오프라인 대비 18.9%↓",
           title:"현대해상 다이렉트 펫보험", product:"굿앤굿우리펫보험 · 반려견",
           stats:[["보상비율","최대 70%"],["비수술 1일","최대 30만"],["수술 당일","최대 250만"]],
-          points:[
-            "자사 <strong>오프라인 대비 18.9% 저렴</strong>한 다이렉트 채널 기준(연 최대 1,000만 원)",
-            "<strong>특정처치(이물제거):</strong> 내시경 최대 200만 원·구토유발약물 최대 20만 원(특약)",
-            "<strong>특정약물(아포퀠·사이토포인트 등)</strong> 회당 10만 원·연 최대 12회 보장(특약)",
-            "<strong>반려견 배상책임</strong> 최대 5,000만 원(자기부담금 5만/10만 원 선택·특약)"
+          features:[
+            ["💸","다이렉트 보험료","자사 오프라인 대비 (연 1,000만 한도)","18.9%↓"],
+            ["🩺","특정처치·이물제거","내시경 200만·구토유발 20만(특약)","최대 200만"],
+            ["💊","특정약물치료(특약)","아포퀠·사이토포인트 (연 12회)","회당 10만"],
+            ["🛡️","반려견 배상책임","자부담 5만·10만 원 선택(특약)","최대 5,000만"]
           ],
           discounts:[["동물등록 5%",""],["유기견 입양 3%",""],["다펫 5%",""],["합산 최대 13%","highlight"]],
           fit:"<strong>피부·특정약물·이물제거</strong> 보장과 <strong>유기견·다펫 할인</strong> 조건이 맞는 보호자",
           note:"* 연간 한도·세부 치과·관절 대기기간 및 할인 증빙 요건은 이동 화면 약관·상품설명서 확인",
-          btn:"현대해상 다이렉트 조회 →"
+          btn:"현대해상 다이렉트 조회 →",
+          approval:"현대해상 심의필 번호 및 유효기간 기입 예정"
         },
         {
           key:"db", cls:"db", rank:"03 · DB손해보험", tag:"할인 최대 25% 조건",
           title:"DB 다이렉트 펫보험", product:"펫블리 반려견보험",
           stats:[["보상비율","50% / 70%"],["연간 한도","최대 2,000만"],["재가입","최대 20세"]],
-          points:[
-            "<strong>1년마다 재가입해 최대 20세까지</strong> 반려견 실손의료비 보장",
-            "<strong>치은염·치주염·치료 목적 스케일링</strong> 등 치과·구강질환 확장보장(특약)",
-            "<strong>MRI·CT·내시경 검사 확대</strong> 및 피부 알레르기·특정약물 특약 구성",
-            "예방접종·봉사동물 은퇴견·헌혈견 등 <strong>다양한 할인 제도</strong> 운영"
+          features:[
+            ["🔄","재가입 보장 기간","1년마다 재가입 실손의료비","최대 20세"],
+            ["🦷","치과·구강 확장(특약)","치은염·치주염·치료 목적 스케일링","치료목적"],
+            ["🔬","검사·피부약 특약","MRI·CT·내시경 및 알레르기 약물","세분화 구성"],
+            ["🏷️","특화 할인 제도","예방접종·은퇴견·헌혈견 등 운영","할인 다양"]
           ],
           discounts:[["동물등록 2%",""],["유기견 3%",""],["다둥이 5~10%",""],["예방접종 2%",""],["은퇴견 8%","ok"],["헌혈견 3%",""],["최대 25%","highlight"]],
           fit:"<strong>치과·피부·검사 특약</strong>을 고르고 <strong>반려견 할인 혜택</strong>을 챙기려는 보호자",
           note:"* 은퇴견·유기견 할인 동시적용 불가. 세부 한도·합산 상한 및 특약은 이동 화면 약관 확인",
-          btn:"DB 다이렉트 보험료 조회 →"
+          btn:"DB 다이렉트 보험료 조회 →",
+          approval:"DB손해보험 심의필 번호 및 유효기간 기입 예정"
         }
       ],
       cat: [
@@ -363,46 +358,49 @@
           key:"kb", cls:"kb", rank:"01 · KB손해보험", tag:"연 총 4,000만 원 한도",
           title:"KB 다이렉트 펫보험", product:"금쪽같은 펫보험 · 반려묘",
           stats:[["보상비율","최대 70%"],["입원 한도","연 2,000만"],["통원 한도","연 2,000만"]],
-          points:[
-            "<strong>입원·통원 분리 총 연 4,000만 원</strong>(2026.01 개정)으로 장기·중증 치료 대비",
-            "<strong>비뇨기·구강/치과</strong> 등 반려묘 다빈도 질환 보장 특약 구성 확인",
-            "<strong>MRI·CT·이물제거 특정처치·특정약물치료</strong> 통합 확장 담보(특약)",
-            "만 0세(생후 61일 이후)부터 가입 연령·최대 만 20세 보장 조건 확인"
+          features:[
+            ["🏥","입·통원 분리 한도","2026.01 개정 · 장기·중증 대비","연 4,000만"],
+            ["💧","비뇨기·구강 질환","반려묘 다빈도 질환 특약 확인","다빈도 대비"],
+            ["🔬","통합 확장 담보(특약)","MRI·CT·이물제거·특정약물치료","핵심 확장"],
+            ["🎂","가입·보장 연령","만 0세(생후 61일~)부터 검토","최대 20세"]
           ],
           discounts:[["동물등록 5%",""],["유기묘 입양 3%",""],["다펫 2~3마리 5%",""],["다펫 4마리↑ 10%","ok"]],
           fit:"방광염·신장·구강 등 <strong>장기 통원·고액 검사 한도</strong>를 중시하는 반려묘 보호자",
           note:"* 반려묘(26.07 약관) 기준 세부 한도·대기기간 및 할인 중복 조건은 이동 화면에서 확인",
-          btn:"KB 다이렉트 보험료 조회 →"
+          btn:"KB 다이렉트 보험료 조회 →",
+          approval:"KB손해보험 심의필 번호 및 유효기간 기입 예정"
         },
         {
           key:"hi", keyId:"hyundai", cls:"hi", rank:"02 · 현대해상", tag:"오프라인 대비 18.9%↓",
           title:"현대해상 다이렉트 펫보험", product:"굿앤굿우리펫보험 · 반려묘",
           stats:[["보상비율","최대 70%"],["비수술 1일","최대 30만"],["수술 당일","최대 250만"]],
-          points:[
-            "자사 <strong>오프라인 대비 18.9% 저렴</strong>한 다이렉트 반려묘 전용 연결",
-            "<strong>비뇨기(방광염 등)·구강/치과</strong> 다빈도 질환 실손 보장(특약)",
-            "<strong>특정처치(이물제거):</strong> 내시경(비수술) 최대 200만 원·구토유발 20만 원(특약)",
-            "<strong>특정약물치료 확대</strong> 및 반려묘 공통 특별약관 보장 범위 확인"
+          features:[
+            ["💸","다이렉트 보험료","자사 오프라인 대비 반려묘 연결","18.9%↓"],
+            ["💧","비뇨기·구강 실손","방광염·구강/치과 다빈도(특약)","다빈도 대비"],
+            ["🩺","특정처치·이물제거","내시경(비수술) 200만·구토유발 20만","최대 200만"],
+            ["💊","특정약물·공통 특약","특정약물치료 확대 및 범위 확인","특약 구성"]
           ],
           discounts:[["동물등록 5%",""],["유기묘 입양 3%",""],["다펫 5%",""],["합산 최대 13%","highlight"]],
           fit:"<strong>이물제거 내시경·특정약물</strong>과 <strong>유기묘·다펫 할인</strong>을 확인하려는 보호자",
           note:"* 반려묘 플랜별 실제 한도·특약·면책기간 및 할인 증빙 요건은 이동 화면 약관 확인",
-          btn:"현대해상 다이렉트 조회 →"
+          btn:"현대해상 다이렉트 조회 →",
+          approval:"현대해상 심의필 번호 및 유효기간 기입 예정"
         },
         {
           key:"db", cls:"db", rank:"03 · DB손해보험", tag:"할인 최대 16% 조건",
           title:"DB 다이렉트 펫보험", product:"펫블리 반려묘보험",
           stats:[["70% 비수술","15만 / 30만"],["수술 당일","최대 200만"],["연간 한도","1,000만(50%:700만)"]],
-          points:[
-            "<strong>1년마다 재가입해 최대 20세까지</strong> 반려묘 실손의료비 보장(50·70% 선택)",
-            "<strong>치과·구강질환 확장보장:</strong> 치석제거·부정교합·구강질환(30일 대기·특약)",
-            "<strong>MRI·CT·내시경 검사 확대</strong>(연간 1회한)로 정밀검사 부담 완화(특약)",
-            "<strong>비뇨기 입원·통원</strong> 및 반려묘 배상책임·장례지원비 특약 선택 가능"
+          features:[
+            ["🔄","재가입 보장 기간","1년마다 재가입(50%·70% 선택)","최대 20세"],
+            ["🦷","치과·구강 확장(특약)","치석제거·부정교합·구강(30일 대기)","치료목적"],
+            ["🔬","MRI·CT·내시경","정밀검사 확대(특약·연간 1회한)","연 1회한"],
+            ["💧","비뇨기·생활 특약","입·통원 및 배상책임·장례지원비","선택 가능"]
           ],
           discounts:[["동물등록 2%",""],["유기묘 입양 3%",""],["다둥이 5~10%",""],["예방접종 2%",""],["일부 합산 최대 6%","ok"],["최대 16%","highlight"]],
           fit:"<strong>구강·치과 및 MRI·CT·내시경</strong> 확장보장을 중점 비교하려는 반려묘 보호자",
           note:"* 동물등록·유기묘·다둥이(2~3마리)·예방접종 합산 최대 6% 한도. 세부 조건 약관 확인",
-          btn:"DB 다이렉트 보험료 조회 →"
+          btn:"DB 다이렉트 보험료 조회 →",
+          approval:"DB손해보험 심의필 번호 및 유효기간 기입 예정"
         }
       ]
     };
@@ -498,9 +496,18 @@
               ${c.stats.map(([l, v]) => `<div class="stat-item"><span class="stat-label">${l}</span><span class="stat-val">${v}</span></div>`).join("")}
             </div>
             <div class="block-title">주요 보상 · 장점</div>
-            <ul class="insurer-points">
-              ${c.points.map((p) => `<li><span>${p}</span></li>`).join("")}
-            </ul>
+            <div class="feat-infographic">
+              ${c.features.map(([ic, t, desc, pill]) => `
+                <div class="feat-tile">
+                  <div class="feat-icon" aria-hidden="true">${ic}</div>
+                  <div class="feat-body">
+                    <div class="feat-title">${t}</div>
+                    <div class="feat-desc">${desc}</div>
+                  </div>
+                  <span class="feat-pill">${pill}</span>
+                </div>
+              `).join("")}
+            </div>
             <div class="block-title">주요 할인 조건</div>
             <div class="discount-wrap">
               ${c.discounts.map(([t, style]) => `<span class="dc-badge ${style}">${t}</span>`).join("")}
@@ -508,6 +515,7 @@
             <div class="fit-box"><strong>추천 대상:</strong> ${c.fit}</div>
             <p class="card-note">${c.note}</p>
             <button type="button" class="btn btn-navy" onclick="openGate('${fnKey}')">${c.btn}</button>
+            <p class="card-approval"><strong>준법감시인 심의필</strong>${c.approval}</p>
           </article>
         `;
       }).join("");
@@ -589,7 +597,7 @@
         type:"다이렉트_경유",
         submittedAt:new Intl.DateTimeFormat("ko-KR",{timeZone:"Asia/Seoul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false}).format(new Date()),
         name, phone, petType:petKey === "dog" ? "강아지" : "고양이", breed:"-", petBirth:"-",
-        region:`다이렉트(${DIRECT_LINKS[selectedInsurer].name})`, preferredTime:isMobile() ? "MO" : "PC",
+        region:`다이렉트(${DIRECT_LINKS[selectedurer].name})`, preferredTime:isMobile() ? "MO" : "PC",
         agreeCollect:document.getElementById("gateAgreeCollect").checked ? "동의" : "미동의",
         agreeThirdParty:document.getElementById("gateAgreeThird").checked ? "동의" : "미동의",
         sourceUrl:targetUrl
