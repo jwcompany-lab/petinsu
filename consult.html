@@ -193,9 +193,9 @@
             <li><span class="aside-num">3</span><span>가입 확인 시 핏펫 어헤드 건강키트 증정</span></li>
           </ul>
           <div class="aside-call">
-            담당 지사 문의 (글로벌금융판매 새길지사 대표 김종욱)
-            <strong>010-8626-9280</strong>
-            <div style="font-size:0.78rem; color:#94A3B8; margin-top:4px;">협회 등록번호 제2009091278호</div>
+            담당 지사 안내
+            <strong>㈜글로벌금융판매 새길지사</strong>
+            <div style="font-size:0.78rem; color:#94A3B8; margin-top:4px;">신청 순서에 따라 소속 유자격 보험설계사가 배정되어 안내드립니다.</div>
           </div>
         </aside>
         <div class="form-card">
@@ -204,15 +204,19 @@
               <div class="field full">
                 <label>반려동물 구분 <span class="req">*</span></label>
                 <div class="radio-pair">
-                  <label class="radio-pill"><input type="radio" name="petType" value="강아지" checked onchange="renderCoverage('dog')" /><span>🐶 강아지</span></label>
-                  <label class="radio-pill"><input type="radio" name="petType" value="고양이" onchange="renderCoverage('cat')" /><span>🐱 고양이</span></label>
+                  <label class="radio-pill"><input type="radio" name="petType" value="강아지" checked onchange="onFormPetChange('dog')" /><span>🐶 강아지</span></label>
+                  <label class="radio-pill"><input type="radio" name="petType" value="고양이" onchange="onFormPetChange('cat')" /><span>🐱 고양이</span></label>
                 </div>
               </div>
-              <div class="field"><label for="breed">품종 (견종/묘종) <span class="req">*</span></label><input type="text" id="breed" placeholder="예: 말티푸, 코숏" required /></div>
+              <div class="field full">
+                <label for="breed">품종 (견종/묘종) <span class="req">*</span><span class="label-hint">(아래 버튼 선택 또는 직접 입력)</span></label>
+                <input type="text" id="breed" placeholder="예: 말티푸, 말티즈 (직접 입력 가능)" oninput="syncBreedChipState()" required />
+                <div id="breedChips" class="chip-group" role="group" aria-label="인기 품종 빠른 선택"></div>
+              </div>
               <div class="field"><label for="petBirth">반려동물 생년월일 <span class="req">*</span></label><input type="date" id="petBirth" required /></div>
+              <div class="field"><label for="region">거주 지역 <span class="req">*</span></label><input type="text" id="region" placeholder="예: 대전 유성구, 충북 청주시" required /></div>
               <div class="field"><label for="ownerName">보호자 성함 <span class="req">*</span></label><input type="text" id="ownerName" placeholder="성함 입력" required /></div>
               <div class="field"><label for="ownerPhone">연락처 <span class="req">*</span></label><input type="tel" id="ownerPhone" placeholder="010-0000-0000" maxlength="13" oninput="formatPhone(this)" required /></div>
-              <div class="field full"><label for="region">거주 지역 <span class="req">*</span></label><input type="text" id="region" placeholder="예: 대전 유성구, 충북 청주시" required /></div>
             </div>
             <div class="consent-group">
               <div class="consent-row">
@@ -270,6 +274,10 @@
 
   <script>
     const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzDoHqplTj-hi3KeFDj5QpHVOXdBwJlclIknwxmqTsc01bW0nmQrBGChLPJVjrZIWkJrQ/exec";
+    const BREED_PRESETS = {
+      dog: ["말티푸", "말티즈", "포메라니안", "토이푸들", "비숑"],
+      cat: ["코숏", "브리티시숏헤어", "먼치킨", "러시안블루", "스코티시폴드"]
+    };
     const COVERAGE_DATA = {
       dog: {
         okTitle:"보장 검토 영역 (강아지 기준)",
@@ -337,6 +345,44 @@
       }
     };
 
+    function renderBreedChips(type) {
+      const wrap = document.getElementById("breedChips");
+      const input = document.getElementById("breed");
+      const list = BREED_PRESETS[type] || BREED_PRESETS.dog;
+      input.placeholder = type === "cat"
+        ? "예: 코숏, 러시안블루 (직접 입력 가능)"
+        : "예: 말티푸, 말티즈 (직접 입력 가능)";
+      wrap.innerHTML =
+        list.map((name) => `<button type="button" class="breed-chip" data-breed="${name}" onclick="pickBreed('${name}')">${name}</button>`).join("") +
+        `<button type="button" class="breed-chip is-direct" onclick="focusBreedInput()">직접 입력</button>`;
+      syncBreedChipState();
+    }
+    function pickBreed(name) {
+      document.getElementById("breed").value = name;
+      syncBreedChipState();
+    }
+    function focusBreedInput() {
+      const input = document.getElementById("breed");
+      input.value = "";
+      syncBreedChipState();
+      input.focus();
+    }
+    function syncBreedChipState() {
+      const val = document.getElementById("breed").value.trim();
+      document.querySelectorAll("#breedChips .breed-chip[data-breed]").forEach((btn) => {
+        btn.classList.toggle("is-active", btn.dataset.breed === val);
+      });
+    }
+    function onFormPetChange(type) {
+      const input = document.getElementById("breed");
+      const oppositeList = type === "cat" ? BREED_PRESETS.dog : BREED_PRESETS.cat;
+      if (oppositeList.includes(input.value.trim())) {
+        input.value = "";
+      }
+      renderBreedChips(type);
+      renderCoverage(type);
+    }
+
     function renderCoverage(type) {
       document.getElementById("covTabDog").classList.toggle("active", type === "dog");
       document.getElementById("covTabCat").classList.toggle("active", type === "cat");
@@ -363,7 +409,7 @@
     function selectFormPet(val) {
       const r = document.querySelector(`input[name="petType"][value="${val}"]`);
       if (r) r.checked = true;
-      renderCoverage(val === "고양이" ? "cat" : "dog");
+      onFormPetChange(val === "고양이" ? "cat" : "dog");
       document.getElementById("consult-form").scrollIntoView({ behavior:"smooth" });
     }
     function formatPhone(el) {
@@ -412,9 +458,9 @@
     if (initPet === "cat") {
       const r = document.querySelector('input[name="petType"][value="고양이"]');
       if (r) r.checked = true;
-      renderCoverage("cat");
+      onFormPetChange("cat");
     } else {
-      renderCoverage("dog");
+      onFormPetChange("dog");
     }
   </script>
 </body>
