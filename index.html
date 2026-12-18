@@ -23,59 +23,364 @@
     </div>
   </header>
 
-  <main class="hero hero-gate">
-    <div class="container hero-grid">
-      <div>
-        <div class="pill-row">
-          <span class="pill pill-navy">제휴 손해보험사 펫보험 비교</span>
-          <span class="pill pill-orange">건강키트 조건부 증정 안내</span>
-        </div>
-        <h1>우리 아이 펫보험 비교하고<br /><span class="accent">핏펫 어헤드 건강키트</span> 받으세요</h1>
-        <p class="hero-lead">원하시는 확인 방식을 선택하시면 <strong>해당 채널 전용 화면으로 이동</strong>해 확인하실 수 있습니다.</p>
-
-        <div class="reward-strip">
-          <div class="reward-strip-head">
-            <strong>핏펫 어헤드 소변검사 건강키트 안내</strong>
-            <span class="reward-tag">가입 조건 충족 시</span>
+  <main>
+    <!-- ② 히어로 (기존 좌·우 2단 유지) -->
+    <section class="hero hero-gate">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-row">
+            <span class="pill pill-navy">제휴 손해보험사 펫보험 비교</span>
+            <span class="pill pill-orange">건강키트 조건부 증정 안내</span>
           </div>
-          <p><strong>전문가 비교상담을 통한 가입</strong> 또는 <strong>다이렉트 전용 제휴 링크를 통한 가입</strong>이 확인된 보호자님께 건강키트를 드립니다.</p>
-          <p class="reward-note">※ 단순 상담 완료나 외부 경로 직접 가입 건은 제공 대상에서 제외되며, 관련 법령 기준에 따라 운영됩니다.</p>
+          <h1>우리 아이 펫보험 비교하고<br /><span class="accent">핏펫 어헤드 건강키트</span> 받으세요</h1>
+          <p class="hero-lead">원하시는 확인 방식을 선택하시면 <strong>해당 채널 전용 화면으로 이동</strong>해 확인하실 수 있습니다.</p>
+
+          <div class="idx-hero-chips">
+            <span class="idx-chip">✓ 비교상담·다이렉트 선택</span>
+            <span class="idx-chip">✓ 슬개골·피부·비뇨기</span>
+            <span class="idx-chip">✓ 대기기간·한도 점검</span>
+            <span class="idx-chip">✓ 가입 확인 시 건강키트</span>
+          </div>
+
+          <div class="reward-strip">
+            <div class="reward-strip-head">
+              <strong>핏펫 어헤드 소변검사 건강키트 안내</strong>
+              <span class="reward-tag">가입 조건 충족 시</span>
+            </div>
+            <p><strong>전문가 비교상담을 통한 가입</strong> 또는 <strong>다이렉트 전용 제휴 링크를 통한 가입</strong>이 확인된 보호자님께 건강키트를 드립니다.</p>
+            <p class="reward-note">※ 단순 상담 완료나 외부 경로 직접 가입 건은 제공 대상에서 제외되며, 관련 법령 기준에 따라 운영됩니다.</p>
+          </div>
+
+          <div id="pickedBanner" class="selected-banner" role="status"></div>
+
+          <div class="cta-pair">
+            <a id="btnConsult" href="consult.html" class="btn btn-orange">전문가 비교상담 신청 →</a>
+            <a id="btnDirect" href="direct.html" class="btn btn-navy">다이렉트 보험료 조회 →</a>
+          </div>
         </div>
 
-        <div id="pickedBanner" class="selected-banner" role="status"></div>
+        <div class="pet-visual-grid">
+          <div class="pet-card" id="cardDog" role="button" tabindex="0" onclick="pickPet('dog')" onkeydown="if(event.key==='Enter')pickPet('dog')">
+            <div class="pet-photo-wrap">
+              <img src="maltipoo.png" alt="아이보리 러그에 앉은 아기 말티푸" onerror="this.replaceWith(makeFallback('🐶','아기 말티푸'))" />
+              <span class="pet-chip">반려견 플랜</span>
+            </div>
+            <div class="pet-card-body">
+              <h3>우리 강아지 펫보험</h3>
+              <p>슬개골·피부·치과·MRI 등 소형견 다빈도 질환 중심 비교</p>
+              <span class="pet-card-link">반려견 선택하기 ✓</span>
+            </div>
+          </div>
 
-        <div class="cta-pair">
-          <a id="btnConsult" href="consult.html" class="btn btn-orange">전문가 비교상담 신청 →</a>
-          <a id="btnDirect" href="direct.html" class="btn btn-navy">다이렉트 보험료 조회 →</a>
+          <div class="pet-card" id="cardCat" role="button" tabindex="0" onclick="pickPet('cat')" onkeydown="if(event.key==='Enter')pickPet('cat')">
+            <div class="pet-photo-wrap">
+              <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=900&q=80" alt="아기 고양이" onerror="this.replaceWith(makeFallback('🐱','아기 고양이'))" />
+              <span class="pet-chip">반려묘 플랜</span>
+            </div>
+            <div class="pet-card-body">
+              <h3>우리 고양이 펫보험</h3>
+              <p>방광염·구강질환·이물질 내시경·입원 보장 중심 비교</p>
+              <span class="pet-card-link">반려묘 선택하기 ✓</span>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="pet-visual-grid">
-        <div class="pet-card" id="cardDog" role="button" tabindex="0" onclick="pickPet('dog')" onkeydown="if(event.key==='Enter')pickPet('dog')">
-          <div class="pet-photo-wrap">
-            <img src="maltipoo.png" alt="아이보리 러그에 앉은 아기 말티푸" onerror="this.replaceWith(makeFallback('🐶','아기 말티푸'))" />
-            <span class="pet-chip">반려견 플랜</span>
-          </div>
-          <div class="pet-card-body">
-            <h3>우리 강아지 펫보험</h3>
-            <p>슬개골·피부·치과·MRI 등 소형견 다빈도 질환 중심 비교</p>
-            <span class="pet-card-link">반려견 선택하기 ✓</span>
-          </div>
+    <!-- ④ 진료비 현황 KPI 4칸 -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">DATA SNAPSHOT</span>
+          <h2>숫자로 먼저 보는 반려동물 진료비 현실</h2>
+          <p>공개 통계 기준 반려동물 평균 진료비와 2026 표준 보상 구조를 한눈에 확인해 보세요.</p>
         </div>
-
-        <div class="pet-card" id="cardCat" role="button" tabindex="0" onclick="pickPet('cat')" onkeydown="if(event.key==='Enter')pickPet('cat')">
-          <div class="pet-photo-wrap">
-            <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=900&q=80" alt="아기 고양이" onerror="this.replaceWith(makeFallback('🐱','아기 고양이'))" />
-            <span class="pet-chip">반려묘 플랜</span>
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <div class="kpi-label">최근 2년 반려동물 평균 치료비</div>
+            <div class="kpi-value">102.7만 원</div>
+            <div class="kpi-sub">2023년(57.7만 원) 대비 증가</div>
           </div>
-          <div class="pet-card-body">
-            <h3>우리 고양이 펫보험</h3>
-            <p>방광염·구강질환·이물질 내시경·입원 보장 중심 비교</p>
-            <span class="pet-card-link">반려묘 선택하기 ✓</span>
+          <div class="kpi-box">
+            <div class="kpi-label">반려견 1마리당 평균 치료비</div>
+            <div class="kpi-value orange">143.3만 원</div>
+            <div class="kpi-sub">고액 수술·장기치료 합산 시 확대</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">10kg 반려견 MRI 전국 평균</div>
+            <div class="kpi-value">약 79.2만 원</div>
+            <div class="kpi-sub">서울 평균 약 81.4만 원</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-label">2026 표준 보상 구조</div>
+            <div class="kpi-value">최대 70%</div>
+            <div class="kpi-sub">최소 자기부담금 3만 원 적용</div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <!-- ⑤ 필요성 공감 배너 -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="idx-empathy-card">
+          <span class="sec-kicker">WHY PET INSURANCE</span>
+          <h2>우리 아이를 위한 건강 대비,<br /><span>펫보험이 필요한 이유</span></h2>
+          <p class="idx-empathy-lead">반려동물은 사람과 달리 국민건강보험이 적용되지 않아, 갑작스러운 검사·수술·반복 통원이 겹치면 목돈 부담이 커지기 쉽습니다.</p>
+          <div class="idx-duo-wrap">
+            <div class="idx-duo-photo">
+              <img src="maltipoo.png" alt="아기 말티푸" onerror="this.replaceWith(makeFallback('🐶','강아지'))" />
+            </div>
+            <span class="idx-duo-plus" aria-hidden="true">+</span>
+            <div class="idx-duo-photo">
+              <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=900&q=80" alt="아기 고양이" onerror="this.replaceWith(makeFallback('🐱','고양이'))" />
+            </div>
+          </div>
+          <div class="idx-empathy-pill">평생을 함께할 가족이지만, 건강보험이 없는 비급여 의료비</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ 투트랙 비교 강점 섹션 (네이비 반전) -->
+    <section class="section section-navy">
+      <div class="container">
+        <div class="idx-twotrack-grid">
+          <div>
+            <span class="idx-dark-kicker">TWO-TRACK COMPARE</span>
+            <h2 class="idx-dark-title">내 상황에 맞춰 고르는<br /><span>2가지 확인 방법</span></h2>
+            <p class="idx-dark-lead">설계사와 꼼꼼히 비교하고 싶다면 비교상담, 직접 보험료만 빠르게 보고 싶다면 다이렉트 전용 화면으로 바로 이동할 수 있습니다.</p>
+            <ul class="idx-check-list">
+              <li>
+                <span class="idx-check-icon">✓</span>
+                <div>
+                  <strong>전문가 1:1 비교상담</strong>
+                  <p>품종·나이·병원 이력에 맞춰 보장 한도·특약·대기기간을 함께 점검합니다.</p>
+                </div>
+              </li>
+              <li>
+                <span class="idx-check-icon">✓</span>
+                <div>
+                  <strong>다이렉트 직접 조회</strong>
+                  <p>KB손해보험 · 현대해상 · DB손해보험 전용 제휴 링크로 바로 확인합니다.</p>
+                </div>
+              </li>
+              <li>
+                <span class="idx-check-icon">✓</span>
+                <div>
+                  <strong>가입 확인 시 건강키트</strong>
+                  <p>비교상담 또는 전용 제휴 링크를 통한 가입 확인 보호자님께 제공합니다.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="idx-phone-mock" aria-label="2가지 확인 경로 바로가기">
+            <div class="idx-phone-top">
+              <span>펫보험 확인 경로 선택</span>
+              <span class="idx-phone-badge">강아지·고양이</span>
+            </div>
+            <div class="idx-mock-list">
+              <a href="consult.html" class="idx-mock-item accent js-consult-link">
+                <div>
+                  <strong>전문가 1:1 비교상담</strong>
+                  <span>품종·병력 맞춤 한도·특약 점검</span>
+                </div>
+                <span class="idx-mock-arrow">신청 →</span>
+              </a>
+              <a href="direct.html" class="idx-mock-item js-direct-link">
+                <div>
+                  <strong>KB손해보험 다이렉트</strong>
+                  <span>금쪽같은 펫보험 전용 링크</span>
+                </div>
+                <span class="idx-mock-arrow">조회 →</span>
+              </a>
+              <a href="direct.html" class="idx-mock-item js-direct-link">
+                <div>
+                  <strong>현대해상 다이렉트</strong>
+                  <span>굿앤굿우리펫보험 전용 링크</span>
+                </div>
+                <span class="idx-mock-arrow">조회 →</span>
+              </a>
+              <a href="direct.html" class="idx-mock-item js-direct-link">
+                <div>
+                  <strong>DB손해보험 다이렉트</strong>
+                  <span>펫블리 반려견·반려묘 전용 링크</span>
+                </div>
+                <span class="idx-mock-arrow">조회 →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="idx-age-panel">
+          <div class="idx-age-head">
+            <h3>연령 증가에 따른 의료비 부담 상승 예시 추이</h3>
+            <span>정액 금액이 아닌 일반적 경향 시각화</span>
+          </div>
+          <svg class="idx-age-svg" viewBox="0 0 800 130" role="img" aria-label="1세에서 5세 이상으로 갈수록 의료비 부담이 높아지는 상승 곡선">
+            <defs>
+              <linearGradient id="ageAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FB923C" stop-opacity="0.38" />
+                <stop offset="100%" stop-color="#FB923C" stop-opacity="0.02" />
+              </linearGradient>
+            </defs>
+            <line x1="40" y1="108" x2="760" y2="108" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" />
+            <line x1="40" y1="68" x2="760" y2="68" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="5 6" />
+            <line x1="40" y1="28" x2="760" y2="28" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="5 6" />
+            <path d="M 80 96 C 210 92, 300 84, 400 72 C 500 59, 600 40, 720 22 L 720 108 L 80 108 Z" fill="url(#ageAreaGrad)" />
+            <path d="M 80 96 C 210 92, 300 84, 400 72 C 500 59, 600 40, 720 22" fill="none" stroke="#FDBA74" stroke-width="4" stroke-linecap="round" />
+            <circle cx="80" cy="96" r="6" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" />
+            <circle cx="240" cy="87" r="6" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" />
+            <circle cx="400" cy="72" r="6" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" />
+            <circle cx="560" cy="49" r="6" fill="#FFFFFF" stroke="#EA580C" stroke-width="3" />
+            <circle cx="720" cy="22" r="7" fill="#EA580C" stroke="#FFFFFF" stroke-width="3" />
+          </svg>
+          <div class="idx-age-labels">
+            <span>1세</span>
+            <span>2세</span>
+            <span>3세</span>
+            <span>4세</span>
+            <span>5세+</span>
+          </div>
+          <p class="idx-age-note">※ 일반적으로 연령이 높아질수록 정기 진료·정밀검사·만성질환 관리 빈도와 비용이 늘어나는 경향이 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑦ 반려동물 치료비 현실 (영수증형 2열 카드) -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">TREATMENT COST</span>
+          <h2>강아지 · 고양이 주요 치료비 현실</h2>
+          <p>반복 통원이 잦은 질환과 목돈이 드는 수술·검사 예시를 한곳에 정리했습니다.</p>
+        </div>
+        <div class="idx-receipt-grid">
+          <article class="idx-receipt dog">
+            <div class="idx-receipt-head">
+              <h3>🐶 강아지 주요 치료비 참고</h3>
+              <span class="idx-receipt-tag">반려견</span>
+            </div>
+            <div class="idx-price-list">
+              <div class="idx-price-row">
+                <span>슬개골 탈구 수술</span>
+                <strong>약 280만 원</strong>
+              </div>
+              <div class="idx-price-row">
+                <span>피부염·외이염 통원 (회당)</span>
+                <strong>약 15만 원</strong>
+              </div>
+            </div>
+            <hr class="idx-dash" />
+            <div class="idx-sub-heading">반려견 주요 치료비 지출 항목 비중</div>
+            <div class="bar-list">
+              <div>
+                <div class="bar-row-head"><span>피부질환 (알러지·외이염 등)</span><span>52.6%</span></div>
+                <div class="bar-track"><div class="bar-fill bar-orange" style="width:52.6%;"></div></div>
+              </div>
+              <div>
+                <div class="bar-row-head"><span>치과·구강질환</span><span>19.5%</span></div>
+                <div class="bar-track"><div class="bar-fill bar-navy" style="width:19.5%;"></div></div>
+              </div>
+              <div>
+                <div class="bar-row-head"><span>외과수술</span><span>18.3%</span></div>
+                <div class="bar-track"><div class="bar-fill bar-teal" style="width:18.3%;"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="idx-receipt cat">
+            <div class="idx-receipt-head">
+              <h3>🐱 고양이 주요 치료비 참고</h3>
+              <span class="idx-receipt-tag">반려묘</span>
+            </div>
+            <div class="idx-price-list">
+              <div class="idx-price-row">
+                <span>방광염 입원 치료</span>
+                <strong>약 150만 원</strong>
+              </div>
+              <div class="idx-price-row">
+                <span>이물질 제거 내시경</span>
+                <strong>약 120만 원</strong>
+              </div>
+            </div>
+            <hr class="idx-dash" />
+            <div class="idx-sub-heading">반려묘 반복 통원 · 고액 검사 체크 포인트</div>
+            <ul class="idx-cat-points">
+              <li><span>💧</span><div><strong>비뇨기 · 방광염:</strong> 재발·입원 시 검사·처치 비용이 반복 누적되기 쉬워 사전 대비가 유리합니다.</div></li>
+              <li><span>🦷</span><div><strong>구강 · 치과 질환:</strong> 구내염·치주질환 등 치료 목적 특약 포함 여부와 대기기간을 확인하세요.</div></li>
+              <li><span>🔬</span><div><strong>이물 내시경 · 정밀검사:</strong> 삼킴 사고와 MRI·CT 확장 한도 구성을 함께 비교해 두면 좋습니다.</div></li>
+            </ul>
+          </article>
+        </div>
+        <div class="source-box"><strong>통계 및 예시 출처:</strong> KB 2025 한국 반려동물 보고서 / 농림축산식품부 「2025년 전국 동물병원 진료비 현황조사 결과」 및 공개데이터 / 보험개발원 통계 참고 예시. 실제 진료비와 보상 금액은 동물병원·체중·처치 및 가입 약관에 따라 달라집니다.</div>
+      </div>
+    </section>
+
+    <!-- ⑧ 진료비 vs 보상 예시 + 하단 반복 CTA -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="sec-head">
+          <span class="sec-kicker">SIMULATION &amp; START</span>
+          <h2>큰돈 드는 치료, 자기부담금·보상비율 적용 예시</h2>
+          <p>특약 가입·대기기간 통과·약관상 보상한도 내 가정 예시이며, 실제 지급액은 상품·플랜별로 달라질 수 있습니다.</p>
+        </div>
+
+        <div class="idx-sim-grid">
+          <article class="idx-sim-card">
+            <div class="idx-sim-top">
+              <span class="idx-sim-label">보장대상 진료비 예시</span>
+              <span class="idx-sim-cap">자부담 3만 원 · 70% 가정</span>
+            </div>
+            <div class="idx-sim-figures">
+              <span class="idx-sim-total">진료비 100만 원</span>
+              <span class="idx-sim-payout">보상 예시 약 67만 9천 원</span>
+            </div>
+            <div class="idx-stack-bar" role="img" aria-label="100만 원 중 보상 예시 67.9%, 본인부담 합계 32.1%">
+              <div class="idx-seg-pay" style="width:67.9%;"></div>
+              <div class="idx-seg-self" style="width:32.1%;"></div>
+            </div>
+            <div class="idx-legend">
+              <span><i class="idx-dot pay"></i>보상 예시 67만 9천 원 (67.9%)</span>
+              <span><i class="idx-dot self"></i>본인부담 합계 32만 1천 원 (32.1%)</span>
+            </div>
+            <div class="idx-sim-formula">계산식: (100만 원 − 3만 원) × 70% = <strong>67만 9천 원</strong></div>
+            <p class="idx-sim-note">※ 본인부담 합계 = 자기부담금 3만 원 + 잔여 30%(29만 1천 원)</p>
+          </article>
+
+          <article class="idx-sim-card">
+            <div class="idx-sim-top">
+              <span class="idx-sim-label">슬개골 수술 예시</span>
+              <span class="idx-sim-cap">지급 한도 250만 원 이내 가정</span>
+            </div>
+            <div class="idx-sim-figures">
+              <span class="idx-sim-total">수술비 280만 원</span>
+              <span class="idx-sim-payout">보상 예시 약 193만 9천 원</span>
+            </div>
+            <div class="idx-stack-bar" role="img" aria-label="280만 원 중 보상 예시 69.25%, 본인부담 합계 30.75%">
+              <div class="idx-seg-pay" style="width:69.25%;"></div>
+              <div class="idx-seg-self" style="width:30.75%;"></div>
+            </div>
+            <div class="idx-legend">
+              <span><i class="idx-dot pay"></i>보상 예시 193만 9천 원 (69.3%)</span>
+              <span><i class="idx-dot self"></i>본인부담 합계 86만 1천 원 (30.7%)</span>
+            </div>
+            <div class="idx-sim-formula">계산식: (280만 원 − 3만 원) × 70% = <strong>193만 9천 원</strong></div>
+            <p class="idx-sim-note">※ 본인부담 합계 = 자기부담금 3만 원 + 잔여 30%(83만 1천 원). 실제 1일·수술 한도와 특약 조건을 확인하세요.</p>
+          </article>
+        </div>
+
+        <div class="idx-final-cta">
+          <h3>지금 우리 아이에게 맞는 방법으로 확인해 보세요</h3>
+          <p>전문가 비교상담 또는 다이렉트 전용 링크로 가입이 확인되면 핏펫 어헤드 소변검사 건강키트를 드립니다.</p>
+          <div id="pickedBannerBottom" class="idx-picked-dark" role="status"></div>
+          <div class="cta-pair">
+            <a id="btnConsultBottom" href="consult.html" class="btn btn-orange">전문가 비교상담 신청 →</a>
+            <a id="btnDirectBottom" href="direct.html" class="btn btn-white-outline">다이렉트 보험료 조회 →</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -88,11 +393,23 @@
     function pickPet(type) {
       document.getElementById("cardDog").classList.toggle("is-picked", type === "dog");
       document.getElementById("cardCat").classList.toggle("is-picked", type === "cat");
-      document.getElementById("btnConsult").href = `consult.html?pet=${type}`;
-      document.getElementById("btnDirect").href = `direct.html?pet=${type}`;
-      const banner = document.getElementById("pickedBanner");
-      banner.textContent = `${type === "dog" ? "🐶 반려견(강아지)" : "🐱 반려묘(고양이)"} 플랜이 선택되었습니다. 아래에서 원하시는 진행 방식을 눌러 주세요.`;
-      banner.classList.add("show");
+
+      const consultHref = `consult.html?pet=${type}`;
+      const directHref = `direct.html?pet=${type}`;
+      document.getElementById("btnConsult").href = consultHref;
+      document.getElementById("btnDirect").href = directHref;
+      document.getElementById("btnConsultBottom").href = consultHref;
+      document.getElementById("btnDirectBottom").href = directHref;
+      document.querySelectorAll(".js-consult-link").forEach((el) => { el.href = consultHref; });
+      document.querySelectorAll(".js-direct-link").forEach((el) => { el.href = directHref; });
+
+      const msg = `${type === "dog" ? "🐶 반려견(강아지)" : "🐱 반려묘(고양이)"} 플랜이 선택되었습니다. 원하시는 진행 방식을 눌러 주세요.`;
+      const bannerTop = document.getElementById("pickedBanner");
+      const bannerBottom = document.getElementById("pickedBannerBottom");
+      bannerTop.textContent = msg;
+      bannerTop.classList.add("show");
+      bannerBottom.textContent = msg;
+      bannerBottom.classList.add("show");
     }
   </script>
 </body>
