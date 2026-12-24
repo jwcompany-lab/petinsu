@@ -24,6 +24,9 @@
     }
     .kdic-list li { position:relative; padding-left:12px; }
     .kdic-list li::before { content:"-"; position:absolute; left:0; top:0; color:#94A3B8; font-weight:700; }
+    .stat-item { justify-content:center; }
+    .stat-label { line-height:1.22; }
+    .stat-sub { display:block; font-size:0.66rem; font-weight:700; color:var(--navy); line-height:1.25; margin-top:2px; }
     @media (max-width:768px) {
       .kdic-box { flex-direction:column; gap:14px; padding:16px; }
       .kdic-logo { width:132px; }
@@ -281,7 +284,7 @@
       <div class="footer-grid single">
         <div>
           <h4>서비스 이용 및 주관·운영 안내</h4>
-          <p>주관사: 주식회사 차집사 (대표자: 선준영) — 경유 이력 확인 전용<br />사업자등록번호: 861-88-03263<br />주소: 서울특별시 영등포구 국제금융로2길 37, 2703호(여의도동, 에스트레뉴)</p>
+          <p>주관사: 주식회사 차집사 (대표자: 선준영)<br />사업자등록번호: 861-88-03263<br />주소: 서울특별시 영등포구 국제금융로2길 37, 2703호(여의도동, 에스트레뉴)</p>
         </div>
       </div>
 
@@ -421,20 +424,31 @@
     const INSURER_DATA = {
       dog: [
         {
-          key:"kb", cls:"kb", rank:"01 · KB손해보험", tag:"연 총 4,000만 원 한도",
-          title:"KB 다이렉트 펫보험", product:"금쪽같은 펫보험 · 반려견",
-          stats:[["보상비율","최대 70%"],["입원 한도","연 2,000만"],["통원 한도","연 2,000만"]],
-          features:[
-            ["🏥","입·통원 분리 한도","2026.01 개정 · 고액·장기 대비","연 4,000만"],
-            ["🔬","통합 확장 담보(특약)","MRI·CT·이물제거·약물·재활","핵심 확장"],
-            ["🦴","관절·치과·백내장","슬·고관절 탈구·구강 수술 특약","특약 구성"],
-            ["🎂","가입·보장 연령","만 0세(생후 61일~)부터 검토","최대 20세"]
+          key:"kb", cls:"kb", rank:"KB손해보험", tag:"",
+          title:"KB 다이렉트 펫보험 (강아지)", product:"0세부터 만 20세까지, 우리 아이를 위한 실비보험",
+          stats:[
+            ["가입 나이","생후 61일~만 10세"],
+            ["보장 나이","재가입 시 최대 20세"],
+            ["보장보험료 (하단안내)","최대 20%할인<span class=\"stat-sub\">(할인대상특약에 한함)</span>"]
           ],
-          discounts:[["동물등록 5%",""],["유기동물 3%",""],["다펫 2~3마리 5%",""],["다펫 4마리↑ 10%","ok"],["봉사·은퇴견 조건 확인",""]],
-          fit:"장기 입원·대수술·항암 등 <strong>고액·중증 치료 한도</strong>를 중시하는 보호자",
-          note:"* 플랜·특약별 가입금액·대기기간(일반 질병 30일 등) 및 할인 중복 조건은 이동 화면 약관 확인",
+          featuresTitle:"주요 보장 (해당 특약 가입 시)",
+          features:[
+            ["🏥","반려동물 의료비","입·통원 치료비부터 수술비까지 (가입금액 한도 내)","특약"],
+            ["🦴","보장범위 확대","슬개골 탈구, 치과·구강질환, 백내장·녹내장 수술, 아토피·외이도염 등 피부질환","특약"],
+            ["🔬","주요 치료비 보장 확대","MRI/CT, 창상·교상 치료비, 백내장/녹내장수술 (연1회 기준)","특약"],
+            ["🏠","반려동물 위탁비용","보호자 상해 입원치료 시 위탁비용 (1일 이상 180일 한도, 실손)","특약"]
+          ],
+          discountsTitle:"보장보험료 할인",
+          discounts:[
+            ["다펫(4마리 이상 가입 시) 10% 할인","ok"],
+            ["동물등록할인 5%할인",""],
+            ["국가봉사동물 은퇴견 입양시 5%할인",""]
+          ],
+          fit:"활발한 우리아이의 <strong>슬개골·고관절 탈구</strong>와 <strong>MRI/CT 검사 보장(특약)</strong>을 중요하게 생각하는 반려견 보호자",
+          note:"* 최대 20% 할인은 다펫·동물등록·입양할인을 모두 적용한 경우이며, 입양할인은 중복 적용되지 않습니다. 보험계약 체결 전 상품설명서 및 약관을 반드시 읽어보시기 바랍니다.",
           btn:"KB 다이렉트 보험료 조회 →",
-          approval:"KB손해보험 심의필 번호 및 유효기간 기입 예정"
+          approvalLabel:"협회심의필",
+          approval:"KB손해보험 협회심의필 번호 및 유효기간 기입 예정"
         },
         {
           key:"hi", keyId:"hyundai", cls:"hi", rank:"02 · 현대해상", tag:"오프라인 대비 18.9%↓",
@@ -471,20 +485,31 @@
       ],
       cat: [
         {
-          key:"kb", cls:"kb", rank:"01 · KB손해보험", tag:"연 총 4,000만 원 한도",
-          title:"KB 다이렉트 펫보험", product:"금쪽같은 펫보험 · 반려묘",
-          stats:[["보상비율","최대 70%"],["입원 한도","연 2,000만"],["통원 한도","연 2,000만"]],
-          features:[
-            ["🏥","입·통원 분리 한도","2026.01 개정 · 장기·중증 대비","연 4,000만"],
-            ["💧","비뇨기·구강 질환","반려묘 다빈도 질환 특약 확인","다빈도 대비"],
-            ["🔬","통합 확장 담보(특약)","MRI·CT·이물제거·특정약물치료","핵심 확장"],
-            ["🎂","가입·보장 연령","만 0세(생후 61일~)부터 검토","최대 20세"]
+          key:"kb", cls:"kb", rank:"KB손해보험", tag:"",
+          title:"KB 다이렉트 펫보험 (고양이)", product:"0세부터 만 20세까지, 우리 아이를 위한 실비보험",
+          stats:[
+            ["가입 나이","생후 61일~만 10세"],
+            ["보장 나이","재가입 시 최대 20세"],
+            ["보장보험료 (하단안내)","최대 18%할인<span class=\"stat-sub\">(할인대상특약에 한함)</span>"]
           ],
-          discounts:[["동물등록 5%",""],["유기묘 입양 3%",""],["다펫 2~3마리 5%",""],["다펫 4마리↑ 10%","ok"]],
-          fit:"방광염·신장·구강 등 <strong>장기 통원·고액 검사 한도</strong>를 중시하는 반려묘 보호자",
-          note:"* 반려묘(26.07 약관) 기준 세부 한도·대기기간 및 할인 중복 조건은 이동 화면에서 확인",
+          featuresTitle:"주요 보장 (해당 특약 가입 시)",
+          features:[
+            ["🏥","반려동물 의료비","입·통원 치료비부터 수술비까지 (가입금액 한도 내)","특약"],
+            ["🦷","보장범위 확대","치석제거·치아부정교합 등 구강질환, 백내장·녹내장, 아토피·외이도염 등 피부질환","특약"],
+            ["🔬","주요 치료비 보장 확대","MRI/CT, 항암약물치료비(연 6회), 특정약물치료비(연 12회)","특약"],
+            ["🏠","반려동물 위탁비용","보호자 상해 입원치료 시 위탁비용 (1일 이상 180일 한도, 실손)","특약"]
+          ],
+          discountsTitle:"보장보험료 할인",
+          discounts:[
+            ["다펫(4마리 이상 가입 시) 10% 할인","ok"],
+            ["동물등록정보 제출시 5% 할인",""],
+            ["입양증명서 제출시 3% 할인",""]
+          ],
+          fit:"우리아이에게 자주 발생하는 <strong>치석제거 등 구강질환</strong>과 <strong>위탁비용 보장(특약)</strong>을 함께 살펴보는 반려묘 보호자",
+          note:"* 최대 18% 할인은 다펫·동물등록·입양할인을 모두 적용한 경우이며, 입양할인은 중복 적용되지 않습니다. 보험계약 체결 전 상품설명서 및 약관을 반드시 읽어보시기 바랍니다.",
           btn:"KB 다이렉트 보험료 조회 →",
-          approval:"KB손해보험 심의필 번호 및 유효기간 기입 예정"
+          approvalLabel:"협회심의필",
+          approval:"KB손해보험 협회심의필 번호 및 유효기간 기입 예정"
         },
         {
           key:"hi", keyId:"hyundai", cls:"hi", rank:"02 · 현대해상", tag:"오프라인 대비 18.9%↓",
@@ -600,18 +625,21 @@
       const grid = document.getElementById("insurerGrid");
       grid.innerHTML = INSURER_DATA[type].map((c) => {
         const fnKey = c.keyId || c.key;
+        const featuresTitle = c.featuresTitle || "주요 보상 · 장점";
+        const discountsTitle = c.discountsTitle || "주요 할인 조건";
+        const approvalLabel = c.approvalLabel || "준법감시인 심의필";
         return `
           <article class="insurer-card ${c.cls}">
             <div class="card-top">
               <span class="insurer-rank">${c.rank}</span>
-              <span class="card-tag">${c.tag}</span>
+              ${c.tag ? `<span class="card-tag">${c.tag}</span>` : ""}
             </div>
             <h3>${c.title}</h3>
             <p class="insurer-product">${c.product}</p>
             <div class="stat-strip">
               ${c.stats.map(([l, v]) => `<div class="stat-item"><span class="stat-label">${l}</span><span class="stat-val">${v}</span></div>`).join("")}
             </div>
-            <div class="block-title">주요 보상 · 장점</div>
+            <div class="block-title">${featuresTitle}</div>
             <div class="feat-infographic">
               ${c.features.map(([ic, t, desc, pill]) => `
                 <div class="feat-tile">
@@ -624,14 +652,14 @@
                 </div>
               `).join("")}
             </div>
-            <div class="block-title">주요 할인 조건</div>
+            <div class="block-title">${discountsTitle}</div>
             <div class="discount-wrap">
               ${c.discounts.map(([t, style]) => `<span class="dc-badge ${style}">${t}</span>`).join("")}
             </div>
             <div class="fit-box"><strong>추천 대상:</strong> ${c.fit}</div>
             <p class="card-note">${c.note}</p>
             <button type="button" class="btn btn-navy" onclick="openGate('${fnKey}')">${c.btn}</button>
-            <p class="card-approval"><strong>준법감시인 심의필</strong>${c.approval}</p>
+            <p class="card-approval"><strong>${approvalLabel}</strong>${c.approval}</p>
           </article>
         `;
       }).join("");
